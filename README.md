@@ -1,5 +1,5 @@
 # 🏥 Clinexa AI — Intelligent Appointment Booking
-### by [JillaniSofTech](https://jillanisoftech.com/) · Built with LangGraph + OpenAI + Streamlit
+### Built with LangGraph + OpenAI + Streamlit
 
 > **Clinexa AI** is a production-grade, conversational appointment booking agent for modern multi-specialty clinics. It combines LangGraph state machines, GPT-4o-mini LLM routing, and a real-time Streamlit UI to deliver an agentic booking experience from greeting to confirmed appointment — entirely through natural conversation.
 
@@ -153,10 +153,8 @@ bookings (booking_id, doctor_id, customer_id,
 
 ---
 
-## 👤 Built by JillaniSofTech
+## 👤 Built by Omar Francisco
 
-**JillaniSofTech** specializes in production-grade AI systems — RAG pipelines, LangGraph agents, LLM integrations, and enterprise automation.
 
-- 🌐 [jillanisoftech.com](https://jillanisoftech.com/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/jillanisofttech/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/omar-francisco-arellano-ganem/)
 - ⭐ Top Rated Plus on Upwork · 20+ Production AI Deployments
